@@ -1,0 +1,5 @@
+python-telegram-bot==20.7
+playwright
+asyncio
+playwright==1.41.0
+python-telegram-bot
