@@ -1,4 +1,7 @@
-python-telegram-bot
+python-telegram-bot==20.7
+playwright
+asyncio
+python-telegram-bot=
 playwright==1.41.0
 greenlet==3.0.3
 
